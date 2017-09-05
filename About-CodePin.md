@@ -45,3 +45,12 @@ both HTML files, where it highlights the given element, and in CSS files, where 
 current rule are highlighted:
 
 ![Live DOM Highlighting](https://raw.githubusercontent.com/CodepinIO/codepin.io/wiki/dom-lighting.gif)
+
+## Inspector
+
+The Inspector allows you to hover your mouse over elements in the preview, and see the associated code
+that was used to make them in the editor.  It is useful for trying to understand how a page works, or
+where exactly to make changes.  When the Inspector is enabled, move your mouse within the preview to highlight
+elements and code, or click on a specific part of the page to turn off the Inspector and focus just on that code.
+
+![Inspector](https://github.com/CodepinIO/codepin.io/blob/wiki/inspector.gif)

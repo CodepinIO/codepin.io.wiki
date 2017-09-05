@@ -16,3 +16,17 @@ both external and internal assets.  You could even have an iframe that shows doc
 other site. 
 
 ![Tutorials](https://raw.githubusercontent.com/CodepinIO/codepin.io/9736308aaf812e64d6ec7ab0c1495adfb938d085/tutorial.gif)
+
+## Desktop vs. Mobile View
+
+The inline preview can be switched from Desktop to Mobile mode, allowing you to see what your page would look
+like at different sizes:
+
+![Preview Modes](https://raw.githubusercontent.com/CodepinIO/codepin.io/wiki/preview-modes.gif)
+
+## Themes
+
+Brackets supports theming, and Thimble ships with the option to switch between a **Light Theme** and a
+**Dark Theme**.  Your choice will be remembered between sessions.
+
+![Themes](https://raw.githubusercontent.com/CodepinIO/codepin.io/wiki/themes.gif)

@@ -102,3 +102,34 @@ You can upload one ore more files (you can't upload a folder, but see below for 
 
 *TIP: if you need to use a secure (i.e., `https://`) version of a resource (script, image, stylesheet, font, ...) and can't find one, you can drag it into your project and host it from securely as part of your published project.*
 
+## Take a Selfie
+
+If you want a quick and fun way to add a picture to a project, you can use the **Selfie** feature.
+There are two ways to use it:
+* from the **Upload** dialog box
+* from the editor, using code completion when you type `<img src=` in an HTML file or `url(` in a CSS file
+
+*NOTE: not all browsers support accessing the web cam, so this feature will only work if your browser supports it.*
+
+## Upload Archives
+
+In addition to uploading a file or files, you can also upload a `.zip` archive.  CodePin will automatically
+extract the archive into the current project, replacing any files that already exist with the same name.
+If the archive's files are contained with a folder, the same directory structure will be created.  This is
+a convenient way to seed a new project with existing files and folders.
+
+You can also easily import something from Github using their `Download` button, which gives a `.zip` file of the repo's current state:
+
+## Publish and Remix
+
+Project files are automatically saved as they change, but are *not* automatically published (or republished).
+When you're happy with your work, you can click the **Publish** button.  You can update your project's title
+at the top of the editor (click the pen icon to edit), and if you want to add a description, you can do that
+within the **Publish** dialog. Once a project is published, you will be given a link that takes you to the hosted
+version.  At the top you'll see a **Remix** button, which anyone can use to make a new project using yours as
+a starting point.  If you publish a project, then make changes, and want those changes to get published as well,
+click the **Publish** button and choose **Update published version**.  You can also choose to **Unpublish** something you've made:
+
+## Export a Project
+
+Importing `*.zip` archives is nice because it allows you to bring pre-made content into your current project.  The same is true in reverse: you can export your current project as a `project.zip` file, and use it elsewhere.  To do so, log in and choose the `Export (.zip)` option.

@@ -26,7 +26,7 @@ like at different sizes:
 
 ## Themes
 
-Brackets supports theming, and Thimble ships with the option to switch between a **Light Theme** and a
+Brackets supports theming, and CodePin ships with the option to switch between a **Light Theme** and a
 **Dark Theme**.  Your choice will be remembered between sessions.
 
 ![Themes](https://raw.githubusercontent.com/CodepinIO/codepin.io/wiki/themes.gif)
@@ -66,3 +66,24 @@ Use the toggle in the settings menu to prevent JavaScript from running in your p
 You can get HTML and CSS documentation by using `Alt+K` or `⌥+K` (OS X) while your cursor is on top of an element or property:
 
 ![Inline docs](https://raw.githubusercontent.com/CodepinIO/codepin.io/wiki/inline-docs.gif)
+
+## Inline Editors
+
+You can view and edit other parts of your project (i.e., linked content from other files) by using Inline Editors.  Place your cursor over the keyword you want to apply the editor to, and press `CTRL+E` or `CMD+E` (OS X).  Inline Editors work differently depending on what you select:
+* **HTML** - you'll see all the CSS that applies to the given element, across any number of CSS files
+* **CSS** - you can use a graphical color picker when you place your cursor on a CSS color value
+* **JS** - you'll see the definition of whatever method, variable, etc you have selected.  HINT: you can use `CTRL+J` or `CMD+J` (OS X) to jump to its definition instead
+
+![Inline Editors](https://raw.githubusercontent.com/CodepinIO/codepin.io/wiki/inline-editors.gif)
+
+## Colour Palette extraction for images
+
+This allows you to easily see what colors are used in any image. Drag an image into your file tree, and click on it. CodePin will automatically pull out many of the prominent colors used in the image and show you their hexadecimal codes.
+
+![Colour Palette](https://raw.githubusercontent.com/CodepinIO/codepin.io/wiki/colour-palette.png)
+
+## File Tree Operations
+
+You can create, delete, and rename files and folders by **right-clicking** the file tree:
+
+

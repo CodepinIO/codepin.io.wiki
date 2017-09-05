@@ -1,0 +1,18 @@
+CodePin is a code editor for HTML, JavaScript, and CSS, and is designed to help people 
+teach, learn, and create the web *with* the web.  Because it uses a forked version
+of Brackets, much of what you can do is the same as for [using the desktop Brackets editor](https://github.com/adobe/brackets/wiki/How-to-Use-Brackets).  Below are descriptions of some of the less-obvious features.
+
+*NOTE: if you find the following animations too small to read, you can open all of the images below in full-size by right-clicking and viewing them on their own.*
+
+## Tutorials
+
+Because CodePin is geared toward teaching and learning, it allows you to bundle a `tutorial.html` file
+along with your project.  When a project has a `tutorial.html` file, it will get an extra option to switch
+in the inline preview between a live view of the current document and the tutorial.  Being able to "pin"
+the tutorial is helpful so you can read a complex set of instructions and follow along in the editor.
+
+For tutorial authors, your `tutorial.html` file can contain any valid HTML document and can use
+both external and internal assets.  You could even have an iframe that shows documentation from some
+other site. 
+
+![Tutorials](https://raw.githubusercontent.com/CodepinIO/codepin.io/9736308aaf812e64d6ec7ab0c1495adfb938d085/tutorial.gif)

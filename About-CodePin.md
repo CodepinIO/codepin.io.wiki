@@ -30,3 +30,18 @@ Brackets supports theming, and Thimble ships with the option to switch between a
 **Dark Theme**.  Your choice will be remembered between sessions.
 
 ![Themes](https://raw.githubusercontent.com/CodepinIO/codepin.io/wiki/themes.gif)
+
+## Disable Line Wrapping
+
+You can disable line wrapping by changing the toggle in the settings menu.
+
+![Settings](https://raw.githubusercontent.com/CodepinIO/codepin.io/wiki/settings.png)
+
+## Live DOM Highlighting
+
+As you work in the editor, the preview will show a live representation of what you type. This includes
+highlighting of DOM elements that correspond to the code under your cursor.  This feature works in
+both HTML files, where it highlights the given element, and in CSS files, where elements that use the
+current rule are highlighted:
+
+![Live DOM Highlighting](https://raw.githubusercontent.com/CodepinIO/codepin.io/wiki/dom-lighting.gif)

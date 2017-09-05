@@ -54,3 +54,13 @@ where exactly to make changes.  When the Inspector is enabled, move your mouse w
 elements and code, or click on a specific part of the page to turn off the Inspector and focus just on that code.
 
 ![Inspector](https://github.com/CodepinIO/codepin.io/blob/wiki/inspector.gif)
+
+## Disable Auto-Executing of JavaScript
+
+Use the toggle in the settings menu to prevent JavaScript from running in your project.
+
+![Disable Auto Executing](https://raw.githubusercontent.com/CodepinIO/codepin.io/wiki/disable-auto-executing.png)
+
+## Inline Docs
+
+You can get HTML and CSS documentation by using `Alt+K` or `⌥+K` (OS X) while your cursor is on top of an element or property:

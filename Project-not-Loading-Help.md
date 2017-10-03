@@ -32,9 +32,9 @@ If that doesn't work, please contact us.
 
 If none of the steps above worked, please let us know!
 
-* Email us at [hdt@codepin.io](mailto:hdt@codepin.io)
+* Email us at [hdt@codepin.io](mailto: codepin.io@gmail.com)
 * Provide as many details as you can, like...
-  * Your Thimble username
+  * Your Codepin username
   * The URL in the browser when you are seeing the error
   * What browser and operating system you are using
   * A screenshot of any console errors happening in the browser

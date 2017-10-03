@@ -13,7 +13,7 @@ If the steps on this page aren't helping, please [contact us](#still-stuck-let-u
 Are you stuck on the green loading screen? Here are a few things you can try...
 
 * First, click the **Try Again** button a few times and see if that helps.
-* Give Thimble a little more time than usual to load, sometimes with a slow network and larger files, it might take longer to download everything. If that doesn't work...
+* Give Codepin a little more time than usual to load, sometimes with a slow network and larger files, it might take longer to download everything. If that doesn't work...
 * [Clear your browser's cache](https://github.com/CodepinIO/codepin.io/wiki/Clearing-your-cache)
 * [Reset your browser's IndexedDB](https://github.com/CodepinIO/codepin.io/wiki/Reset-indexedDB)
 
@@ -23,7 +23,7 @@ If that doesn't work, please contact us.
 This error means that the editor was unable to load.
 
 * First, are you using Private Browsing when using CodePin?
-  * Turn it off and reload the page, Thimble needs to store some of your files in the browser storage, which is disabled when you're using Private Browsing.
+  * Turn it off and reload the page, Codepin needs to store some of your files in the browser storage, which is disabled when you're using Private Browsing.
 * Click the **Reload Now** button a few times and see if that helps.
 
 If that doesn't work, please contact us.
